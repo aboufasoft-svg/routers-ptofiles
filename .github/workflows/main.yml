@@ -1,4 +1,4 @@
-name: Validate & Deploy Router Profiles to Cloudflare Pages
+name: Validate & Update Router Profiles Manifest
 
 on:
   push:
@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 jobs:
-  build-and-deploy:
+  build-manifest:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -38,16 +38,8 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add public/manifest.json
           if git diff --cached --quiet; then
-            echo "لا توجد تغييرات في manifest.json"
+            echo "No changes in manifest.json"
           else
             git commit -m "chore: update Cloudflare profiles manifest.json [skip ci]"
             git push
           fi
-
-      - name: Deploy to Cloudflare Pages (optional if secrets configured)
-        if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
-        uses: cloudflare/wrangler-action@v3
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy public --project-name=${{ vars.CLOUDFLARE_PROJECT_NAME || 'routers-ptofiles' }}

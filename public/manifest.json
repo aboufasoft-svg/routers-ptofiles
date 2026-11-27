@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "profiles": [
+    {
+      "id": "asus_asuswrt",
+      "version": 1,
+      "name": "AsusWRT Family",
+      "url": "https://router-profiles.pages.dev/profiles/asus_asuswrt.json",
+      "sha256": "319c387d45eac204e143e561fa0a4462ef384328caff653351dce0e868a39968"
+    },
+    {
+      "id": "dlink_dsl224_boa",
+      "version": 1,
+      "name": "D-Link DSL-224 / Boa Realtek Family",
+      "url": "https://router-profiles.pages.dev/profiles/dlink_dsl224_boa.json",
+      "sha256": "bbf2fdfda97653ec0bc8919bded304d4fbde6d32be2bc9ea2b2f7f2da4221122"
+    },
+    {
+      "id": "dlink_hnap",
+      "version": 1,
+      "name": "D-Link Modern HNAP Family",
+      "url": "https://router-profiles.pages.dev/profiles/dlink_hnap.json",
+      "sha256": "f3fbf318595bccd0fd2cec8c8495db2f5a5d23a9330e66e6960ef56eb4ef9013"
+    },
+    {
+      "id": "fritzbox_tr064",
+      "version": 1,
+      "name": "AVM FRITZ!Box TR-064 Family",
+      "url": "https://router-profiles.pages.dev/profiles/fritzbox_tr064.json",
+      "sha256": "0f870583a098d1520d716fdecd8472e4ed1b401cce6b4bbd8a34997b9e6e3bf2"
+    },
+    {
+      "id": "goahead_tenda",
+      "version": 1,
+      "name": "GoAhead / Tenda / Netis Family",
+      "url": "https://router-profiles.pages.dev/profiles/goahead_tenda.json",
+      "sha256": "b43e88fd4c26672272a0b6a1e588e7cb960a6cbbb6f32a3acf41ac91fed6496f"
+    },
+    {
+      "id": "huawei_hg_series",
+      "version": 1,
+      "name": "Huawei HG532 / HG658 / HG8245 / HiLink Family",
+      "url": "https://router-profiles.pages.dev/profiles/huawei_hg_series.json",
+      "sha256": "8c8994aba23f81db56c00dcbc3f07aec0b749d06a9aaa298e8ef5b37cd28573a"
+    },
+    {
+      "id": "mikrotik_routeros",
+      "version": 1,
+      "name": "MikroTik RouterOS Family",
+      "url": "https://router-profiles.pages.dev/profiles/mikrotik_routeros.json",
+      "sha256": "32111e1e54bc21bd10deef58a1874c32ba13937440ba6d5cca9492e69d0f2a7e"
+    },
+    {
+      "id": "netgear_genie",
+      "version": 1,
+      "name": "Netgear Genie / SOAP Family",
+      "url": "https://router-profiles.pages.dev/profiles/netgear_genie.json",
+      "sha256": "080d68320801bfab19d70a55c437a66ff4f25bcc7819e947f59573de35ea7ed7"
+    },
+    {
+      "id": "openwrt_luci",
+      "version": 1,
+      "name": "OpenWrt / LuCI Family",
+      "url": "https://router-profiles.pages.dev/profiles/openwrt_luci.json",
+      "sha256": "35fa0205c7b99b62b9e40b27d8bb5c3ef4cc7b937809b44a489802782a00328d"
+    },
+    {
+      "id": "sagemcom_xmo",
+      "version": 1,
+      "name": "Sagemcom XMO / REST Family",
+      "url": "https://router-profiles.pages.dev/profiles/sagemcom_xmo.json",
+      "sha256": "203b159e3a585a2c972620961834486df2c9fc0ca349da53ce80df5e917c66e9"
+    },
+    {
+      "id": "topnet_zte_vn020",
+      "version": 1,
+      "name": "TOPNET / ZTE VN020 & ZXHN Family",
+      "url": "https://router-profiles.pages.dev/profiles/topnet_zte_vn020.json",
+      "sha256": "138d3432cd03280be611f4c77166a27851c4135a052c29a40369542b99b87f33"
+    },
+    {
+      "id": "zte_gch",
+      "version": 1,
+      "name": "ZTE ZXHN .gch Family",
+      "url": "https://router-profiles.pages.dev/profiles/zte_gch.json",
+      "sha256": "76a8117baef568a172449961e79aaa12d881f1edd8ae0791fa792cbbadd8a425"
+    },
+    {
+      "id": "zyxel_vmg",
+      "version": 1,
+      "name": "Zyxel VMG Family",
+      "url": "https://router-profiles.pages.dev/profiles/zyxel_vmg.json",
+      "sha256": "7b6e41621f6de1ed848432bca20612b999546712cd0bd5405d30b8a965bde527"
+    }
+  ]
+}

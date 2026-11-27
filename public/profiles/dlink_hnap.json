@@ -1,0 +1,26 @@
+{
+  "id": "dlink_hnap",
+  "name": "D-Link Modern HNAP Family",
+  "signatures": {
+    "family": "dlink",
+    "keywords": ["/hnap1/", "hnap", "soapaction"],
+    "min_score": 4
+  },
+  "auth": {
+    "methods": ["hnap"],
+    "login_paths": ["/HNAP1/", "/"]
+  },
+  "capabilities": {
+    "list_devices": true,
+    "block_mac": false,
+    "disconnect_client": false,
+    "wifi_read": true,
+    "wifi_write": false,
+    "dns_read": false,
+    "dns_write": false,
+    "dsl_info": false,
+    "parental": false,
+    "reboot": false,
+    "read_only": true
+  }
+}

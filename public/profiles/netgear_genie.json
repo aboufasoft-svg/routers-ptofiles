@@ -1,0 +1,27 @@
+{
+  "id": "netgear_genie",
+  "version": 1,
+  "name": "Netgear Genie / SOAP Family",
+  "signatures": {
+    "family": "netgear",
+    "keywords": ["netgear", "dev_device", "soap/server_sa"],
+    "min_score": 2
+  },
+  "auth": {
+    "methods": ["basic", "form"],
+    "login_paths": ["/DEV_device.htm", "/"]
+  },
+  "capabilities": {
+    "list_devices": true,
+    "block_mac": false,
+    "disconnect_client": false,
+    "wifi_read": true,
+    "wifi_write": false,
+    "dns_read": false,
+    "dns_write": false,
+    "dsl_info": false,
+    "parental": false,
+    "reboot": false,
+    "read_only": true
+  }
+}

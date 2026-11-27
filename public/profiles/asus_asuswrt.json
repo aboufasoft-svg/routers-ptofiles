@@ -1,0 +1,27 @@
+{
+  "id": "asus_asuswrt",
+  "version": 1,
+  "name": "AsusWRT Family",
+  "signatures": {
+    "family": "asus",
+    "keywords": ["asus", "asuswrt", "appget.cgi"],
+    "min_score": 2
+  },
+  "auth": {
+    "methods": ["form"],
+    "login_paths": ["/Main_Login.asp", "/"]
+  },
+  "capabilities": {
+    "list_devices": true,
+    "block_mac": false,
+    "disconnect_client": false,
+    "wifi_read": true,
+    "wifi_write": false,
+    "dns_read": false,
+    "dns_write": false,
+    "dsl_info": false,
+    "parental": false,
+    "reboot": false,
+    "read_only": true
+  }
+}

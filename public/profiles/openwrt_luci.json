@@ -1,0 +1,26 @@
+{
+  "id": "openwrt_luci",
+  "name": "OpenWrt / LuCI Family",
+  "signatures": {
+    "family": "openwrt",
+    "keywords": ["openwrt", "/cgi-bin/luci", "luci-theme"],
+    "min_score": 2
+  },
+  "auth": {
+    "methods": ["luci", "form"],
+    "login_paths": ["/cgi-bin/luci", "/"]
+  },
+  "capabilities": {
+    "list_devices": true,
+    "block_mac": false,
+    "disconnect_client": false,
+    "wifi_read": true,
+    "wifi_write": false,
+    "dns_read": false,
+    "dns_write": false,
+    "dsl_info": false,
+    "parental": false,
+    "reboot": false,
+    "read_only": true
+  }
+}

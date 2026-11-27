@@ -1,0 +1,26 @@
+{
+  "id": "huawei_hg_series",
+  "name": "Huawei HG532 / HG658 / HG8245 / HiLink Family",
+  "signatures": {
+    "family": "huawei",
+    "keywords": ["huawei", "echolife", "hg532", "hg658", "hg8245", "hg8145"],
+    "min_score": 2
+  },
+  "auth": {
+    "methods": ["token_xml", "form"],
+    "login_paths": ["/api/webserver/token", "/index.html", "/"]
+  },
+  "capabilities": {
+    "list_devices": true,
+    "block_mac": false,
+    "disconnect_client": false,
+    "wifi_read": true,
+    "wifi_write": false,
+    "dns_read": false,
+    "dns_write": false,
+    "dsl_info": false,
+    "parental": false,
+    "reboot": true,
+    "read_only": false
+  }
+}

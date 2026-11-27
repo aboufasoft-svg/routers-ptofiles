@@ -1,0 +1,27 @@
+{
+  "id": "zyxel_vmg",
+  "version": 1,
+  "name": "Zyxel VMG Family",
+  "signatures": {
+    "family": "zyxel",
+    "keywords": ["zyxel", "vmg"],
+    "min_score": 2
+  },
+  "auth": {
+    "methods": ["form", "basic"],
+    "login_paths": ["/login", "/"]
+  },
+  "capabilities": {
+    "list_devices": true,
+    "block_mac": false,
+    "disconnect_client": false,
+    "wifi_read": true,
+    "wifi_write": false,
+    "dns_read": false,
+    "dns_write": false,
+    "dsl_info": true,
+    "parental": false,
+    "reboot": false,
+    "read_only": true
+  }
+}

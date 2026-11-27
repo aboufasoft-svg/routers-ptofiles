@@ -1,0 +1,34 @@
+{
+  "id": "dlink_dsl224_boa",
+  "name": "D-Link DSL-224 / Boa Realtek Family",
+  "signatures": {
+    "family": "dlink",
+    "server": "boa",
+    "keywords": ["dsl-224", "top.dsl224", "d-link", "dlink"],
+    "min_score": 2
+  },
+  "auth": {
+    "methods": ["boa_form", "basic"],
+    "login_paths": ["/boaform/formLogin", "/boaform/admin/formLogin", "/status.asp", "/"]
+  },
+  "endpoints": {
+    "devices": ["/dhcptbl.asp", "/dhcpd.asp", "/status_dhcp.asp", "/lan_dhcp.asp"],
+    "dsl": ["/status.asp", "/status_dsl.asp", "/dslinfo.asp"],
+    "wifi": ["/wlbasic.asp", "/wlwpa.asp", "/wlan_basic.asp"],
+    "mac_filter": "/boaform/formMacFilter",
+    "reboot": "/boaform/formReboot"
+  },
+  "capabilities": {
+    "list_devices": true,
+    "block_mac": true,
+    "disconnect_client": false,
+    "wifi_read": true,
+    "wifi_write": false,
+    "dns_read": false,
+    "dns_write": false,
+    "dsl_info": true,
+    "parental": false,
+    "reboot": true,
+    "read_only": false
+  }
+}

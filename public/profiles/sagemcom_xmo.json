@@ -1,0 +1,26 @@
+{
+  "id": "sagemcom_xmo",
+  "name": "Sagemcom XMO / REST Family",
+  "signatures": {
+    "family": "sagemcom",
+    "keywords": ["sagemcom", "$.xmo", "/rest/v1/", "f@st"],
+    "min_score": 2
+  },
+  "auth": {
+    "methods": ["xmo"],
+    "login_paths": ["/rest/v1/system/info", "/"]
+  },
+  "capabilities": {
+    "list_devices": true,
+    "block_mac": false,
+    "disconnect_client": false,
+    "wifi_read": true,
+    "wifi_write": false,
+    "dns_read": false,
+    "dns_write": false,
+    "dsl_info": false,
+    "parental": false,
+    "reboot": false,
+    "read_only": true
+  }
+}

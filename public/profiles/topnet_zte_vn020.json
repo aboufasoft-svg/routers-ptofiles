@@ -1,0 +1,26 @@
+{
+  "id": "topnet_zte_vn020",
+  "name": "TOPNET / ZTE VN020 & ZXHN Family",
+  "signatures": {
+    "family": "topnet",
+    "keywords": ["topnet", "vn020", "zxhn", "zte"],
+    "min_score": 2
+  },
+  "auth": {
+    "methods": ["form", "lua"],
+    "login_paths": ["/login.htm", "/index.htm", "/"]
+  },
+  "capabilities": {
+    "list_devices": true,
+    "block_mac": true,
+    "disconnect_client": false,
+    "wifi_read": true,
+    "wifi_write": true,
+    "dns_read": true,
+    "dns_write": true,
+    "dsl_info": true,
+    "parental": true,
+    "reboot": true,
+    "read_only": false
+  }
+}

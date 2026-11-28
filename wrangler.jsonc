@@ -1,7 +1,9 @@
 {
   "name": "routers-ptofiles",
+  "main": "worker.js",
   "compatibility_date": "2026-11-27",
   "assets": {
-    "directory": "./public"
+    "directory": "./public",
+    "binding": "ASSETS"
   }
 }

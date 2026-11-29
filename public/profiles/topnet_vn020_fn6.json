@@ -1,0 +1,40 @@
+{
+  "id": "topnet_vn020_fn6",
+  "version": 1,
+  "verified": true,
+  "name": "TOPNET VN020-FN6",
+  "signatures": {
+    "family": "topnet",
+    "keywords": [
+      "vn020-fn6",
+      "topnet"
+    ],
+    "min_score": 2
+  },
+  "auth": {
+    "methods": [
+      "js_hash"
+    ],
+    "login_paths": [
+      "/login.htm"
+    ]
+  },
+  "endpoints": {
+    "devices": [
+      "/"
+    ]
+  },
+  "capabilities": {
+    "list_devices": true,
+    "block_mac": true,
+    "disconnect_client": false,
+    "wifi_read": true,
+    "wifi_write": true,
+    "dns_read": false,
+    "dns_write": false,
+    "dsl_info": false,
+    "parental": false,
+    "reboot": true,
+    "read_only": false
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "diagnostic_id": "diag_vn020_fn6_a07c0990",
+  "timestamp": "2026-11-29 17:50:36",
+  "platform": "android",
+  "host": "192.168.1.1",
+  "kind": "topnet",
+  "last_error": "",
+  "fingerprint": {
+    "host": "192.168.1.1",
+    "reachable": true,
+    "scheme": "http",
+    "vendor": "TOPNET",
+    "model": "VN020-FN6",
+    "firmware": "",
+    "family": "topnet",
+    "auth_type": "js_hash",
+    "protocols": [
+      "http",
+      "upnp"
+    ],
+    "server_header": "Virtual Web 0.9",
+    "auth_realm": "",
+    "login_path": "/login.htm",
+    "available_paths": [
+      "/",
+      "/login.htm"
+    ],
+    "upnp": {
+      "friendlyName": "TOPNET VDSL Router VN020-F6",
+      "manufacturer": "TP-Link",
+      "modelName": "TOPNET VDSL Router VN020-F6",
+      "modelNumber": "8671x"
+    },
+    "confidence": 1,
+    "evidence": [
+      "server:Virtual Web 0.9",
+      "family:topnet",
+      "model:VN020-FN6",
+      "upnp:TOPNET VDSL Router VN020-F6"
+    ]
+  },
+  "received_at": "2026-11-29T16:50:37.274Z"
+}

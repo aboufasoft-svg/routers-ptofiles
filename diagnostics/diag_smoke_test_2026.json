@@ -1,0 +1,7 @@
+{
+  "diagnostic_id": "diag_smoke_test_2026",
+  "host": "192.168.1.1",
+  "kind": "test",
+  "last_error": "smoke test",
+  "received_at": "2026-11-29T11:59:37.719Z"
+}

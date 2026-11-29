@@ -1,0 +1,23 @@
+{
+  "diagnostic_id": "diag_unknown_failed_ffa2b4b2",
+  "timestamp": "2026-11-29 20:08:30",
+  "platform": "android",
+  "host": "192.168.1.71",
+  "kind": "unknown-failed",
+  "last_error": "فشل الدخول",
+  "fingerprint": {},
+  "capabilities": {},
+  "network_check": {
+    "host": "192.168.1.71",
+    "local_ip": "10.220.124.212",
+    "detected_gateway": "",
+    "same_subnet": false,
+    "vpn_suspected": false,
+    "open_ports": [],
+    "gateway_ports": [],
+    "ok_for_router_probe": false,
+    "diagnosis_code": "vpn_or_mobile_data",
+    "message_ar": "يبدو أن الاتصال لا يمر عبر شبكة الواي فاي المحلية للراوتر (أوقف بيانات الهاتف 4G/5G أو أي VPN وتأكد من الاتصال بواي فاي الراوتر)."
+  },
+  "received_at": "2026-11-29T19:08:31.056Z"
+}

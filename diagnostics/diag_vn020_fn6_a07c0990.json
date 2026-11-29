@@ -1,7 +1,7 @@
 {
   "diagnostic_id": "diag_vn020_fn6_a07c0990",
-  "timestamp": "2026-11-29 17:51:22",
-  "platform": "android",
+  "timestamp": "2026-11-29 18:00:30",
+  "platform": "linux",
   "host": "192.168.1.1",
   "kind": "topnet",
   "last_error": "",
@@ -39,5 +39,5 @@
       "upnp:TOPNET VDSL Router VN020-F6"
     ]
   },
-  "received_at": "2026-11-29T16:51:22.902Z"
+  "received_at": "2026-11-29T17:00:31.597Z"
 }

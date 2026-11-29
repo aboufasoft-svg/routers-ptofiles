@@ -1,6 +1,6 @@
 {
   "diagnostic_id": "diag_topnet_5730b9f5",
-  "timestamp": "2026-11-29 13:29:56",
+  "timestamp": "2026-11-29 13:33:00",
   "platform": "android",
   "host": "192.168.1.1",
   "kind": "topnet",
@@ -23,5 +23,5 @@
     "confidence": 0,
     "evidence": []
   },
-  "received_at": "2026-11-29T12:29:55.990Z"
+  "received_at": "2026-11-29T12:33:00.103Z"
 }

@@ -1,0 +1,27 @@
+{
+  "diagnostic_id": "diag_topnet_5730b9f5",
+  "timestamp": "2026-11-29 13:29:56",
+  "platform": "android",
+  "host": "192.168.1.1",
+  "kind": "topnet",
+  "last_error": "",
+  "fingerprint": {
+    "host": "192.168.1.1",
+    "reachable": false,
+    "scheme": "http",
+    "vendor": "",
+    "model": "",
+    "firmware": "",
+    "family": "unknown",
+    "auth_type": "unknown",
+    "protocols": [],
+    "server_header": "",
+    "auth_realm": "",
+    "login_path": "",
+    "available_paths": [],
+    "upnp": {},
+    "confidence": 0,
+    "evidence": []
+  },
+  "received_at": "2026-11-29T12:29:55.990Z"
+}

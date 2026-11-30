@@ -1,0 +1,42 @@
+{
+  "id": "dlink_dsl_224",
+  "version": 1,
+  "verified": true,
+  "name": "D-Link DSL-224",
+  "signatures": {
+    "family": "dlink",
+    "keywords": [
+      "dsl-224",
+      "d-link",
+      "dlink",
+      "top.location.href"
+    ],
+    "min_score": 2
+  },
+  "auth": {
+    "methods": [
+      "form"
+    ],
+    "login_paths": [
+      "/login.htm"
+    ]
+  },
+  "endpoints": {
+    "devices": [
+      "/"
+    ]
+  },
+  "capabilities": {
+    "list_devices": true,
+    "block_mac": true,
+    "disconnect_client": false,
+    "wifi_read": true,
+    "wifi_write": false,
+    "dns_read": false,
+    "dns_write": false,
+    "dsl_info": true,
+    "parental": false,
+    "reboot": true,
+    "read_only": false
+  }
+}

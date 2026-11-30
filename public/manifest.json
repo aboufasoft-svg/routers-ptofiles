@@ -16,6 +16,13 @@
       "sha256": "bbf2fdfda97653ec0bc8919bded304d4fbde6d32be2bc9ea2b2f7f2da4221122"
     },
     {
+      "id": "dlink_dsl_224",
+      "version": 1,
+      "name": "D-Link DSL-224",
+      "url": "https://routers-ptofiles.aboufasoft.workers.dev/profiles/dlink_dsl_224.json",
+      "sha256": "ab8d54d2b18cd8990f15e7bb590d0635ed696bdc1864174c623f5015bac1cbca"
+    },
+    {
       "id": "dlink_hnap",
       "version": 1,
       "name": "D-Link Modern HNAP Family",
@@ -70,6 +77,13 @@
       "name": "Sagemcom XMO / REST Family",
       "url": "https://routers-ptofiles.aboufasoft.workers.dev/profiles/sagemcom_xmo.json",
       "sha256": "203b159e3a585a2c972620961834486df2c9fc0ca349da53ce80df5e917c66e9"
+    },
+    {
+      "id": "topnet_vn020_fn6",
+      "version": 1,
+      "name": "TOPNET VN020-FN6",
+      "url": "https://routers-ptofiles.aboufasoft.workers.dev/profiles/topnet_vn020_fn6.json",
+      "sha256": "5e7722c41e647f027ba247a17954d8ae817323baf2af5138de8ec3d4c9d25a24"
     },
     {
       "id": "topnet_zte_vn020",

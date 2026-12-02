@@ -1,0 +1,27 @@
+{
+  "diagnostic_id": "diag_test2026_511c9595",
+  "timestamp": "2026-12-02 13:50:50",
+  "platform": "linux",
+  "host": "192.168.1.1",
+  "kind": "test",
+  "last_error": "",
+  "fingerprint": {
+    "host": "192.168.1.1",
+    "reachable": false,
+    "scheme": "http",
+    "vendor": "SmokeTest",
+    "model": "Test2026",
+    "firmware": "",
+    "family": "unknown",
+    "auth_type": "unknown",
+    "protocols": [],
+    "server_header": "",
+    "auth_realm": "",
+    "login_path": "",
+    "available_paths": [],
+    "upnp": {},
+    "confidence": 0,
+    "evidence": []
+  },
+  "received_at": "2026-12-02T12:50:51.063Z"
+}
